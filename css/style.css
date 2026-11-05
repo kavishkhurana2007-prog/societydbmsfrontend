@@ -25,7 +25,12 @@ body {
     flex-direction: column;
     flex-shrink: 0;
 }
-
+.sidebar-footer p {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #888;
+    line-height: 1.5;
+}
 .logo {
     padding: 5px 12px 30px;
 }
