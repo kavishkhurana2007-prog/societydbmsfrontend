@@ -1,6 +1,4 @@
-
-const API_BASE = "http://localhost/nsut-backend/api";
-
+const API_BASE = "https://apidbmsproject.kavishkhurana.xyz/api";
 async function apiRequest(endpoint,options={}) {
     try {
         const response = await fetch(`${API_BASE}${endpoint}`,{
